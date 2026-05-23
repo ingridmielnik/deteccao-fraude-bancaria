@@ -25,7 +25,7 @@ public class AiAnalysisService {
             String response = chatModel.call(new Prompt(prompt))
                     .getResult()
                     .getOutput()
-                    .getContent();
+                    .getText();
 
             return parseResponse(response);
         } catch (Exception e) {
