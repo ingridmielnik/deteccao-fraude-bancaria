@@ -1,7 +1,7 @@
 # FinGuard AI — Real-Time Fraud Detection Platform
 
 [![CI](https://github.com/ingridmielnik/deteccao-fraude-bancaria/actions/workflows/ci.yml/badge.svg)](https://github.com/ingridmielnik/deteccao-fraude-bancaria/actions/workflows/ci.yml)
-[![Java](https://img.shields.io/badge/Java-21-orange.svg)](https://adoptium.net/)
+[![Java](https://img.shields.io/badge/Java-25-orange.svg)](https://adoptium.net/)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.3-green.svg)](https://spring.io/projects/spring-boot)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
@@ -72,7 +72,7 @@ sequenceDiagram
 
 | Layer | Technology |
 |-------|-----------|
-| Language | Java 21 (Eclipse Temurin) |
+| Language | Java 25 (Eclipse Temurin) |
 | Framework | Spring Boot 3.3.x |
 | AI | Spring AI + Ollama (gemma3:1b) |
 | Messaging | Apache Kafka (KRaft mode, no ZooKeeper) |
@@ -89,7 +89,7 @@ sequenceDiagram
 
 | Decision | Rationale |
 |----------|-----------|
-| **Java 21 LTS** | Latest long-term support release; virtual threads, pattern matching |
+| **Java 25** | Latest stable release; virtual threads, pattern matching, structured concurrency |
 | **Kafka KRaft** | Eliminates ZooKeeper dependency; minimal resource footprint |
 | **gemma3:1b** | Ultra-lightweight AI model (~1GB RAM); fast inference; free |
 | **Single PostgreSQL** | Multiple logical databases in one instance to minimize memory |
